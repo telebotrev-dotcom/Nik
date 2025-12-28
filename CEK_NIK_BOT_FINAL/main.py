@@ -7,11 +7,11 @@ from datetime import datetime
 from collections import defaultdict
 from random import randint, choice
 
-BOT_TOKEN = "8449050503:AAH1kpDMHJ-CxVSutMlTu18SMXNnO5xkDu8"
+BOT_TOKEN = "7827613262:AAF2P9v5hUBaU9AK5D3Rv-Jk21_H6M-0Pno"
 bot = telebot.TeleBot(BOT_TOKEN)
 
 # ADMIN ONLY SETUP
-ADMIN_IDS = [7086594019]  # Ganti dengan ID kamu dari hasil /myid
+ADMIN_IDS = [8086581937]  # Ganti dengan ID kamu dari hasil /myid
 def is_admin(user_id):
     return user_id in ADMIN_IDS
 
